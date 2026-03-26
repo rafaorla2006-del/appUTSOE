@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="24dp"
+        android:orientation="vertical">
+
+        <!-- Tarjeta Principal Blanca -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@android:color/white"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:background="@drawable/card_border">
+
+                <!-- Título: Resumen de Compra -->
+                <TextView
+                    android:id="@+id/tv_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Resumen de Compra"
+                    android:textColor="#0B3D6E"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- Detalles de la compra -->
+                <TextView
+                    android:id="@+id/tv_course_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre del curso: Inversiones gerenciales"
+                    android:textColor="#444444"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/tv_course_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Precio a pagar: $1000.0"
+                    android:textColor="#444444"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fecha: 07/11/2025"
+                    android:textColor="#444444"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- Subtítulo: Método de pago -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Selecciona un método de pago"
+                    android:textColor="#333333"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Opciones de pago (RadioGroup) -->
+                <RadioGroup
+                    android:id="@+id/payment_methods_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_debit"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Tarjeta de débito"
+                        android:textSize="16sp"
+                        android:paddingStart="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:checked="true"
+                        android:buttonTint="#5E35B1"/> <!-- Tinte morado/azul similar a la imagen -->
+
+                    <RadioButton
+                        android:id="@+id/rb_credit"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Tarjeta de crédito"
+                        android:textSize="16sp"
+                        android:paddingStart="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:buttonTint="#555555"/>
+
+                    <RadioButton
+                        android:id="@+id/rb_reference"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Generar referencia"
+                        android:textSize="16sp"
+                        android:paddingStart="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:buttonTint="#555555"/>
+
+                    <RadioButton
+                        android:id="@+id/rb_oxxo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="OXXO"
+                        android:textSize="16sp"
+                        android:paddingStart="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:buttonTint="#555555"/>
+
+                    <RadioButton
+                        android:id="@+id/rb_paypal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="PayPal"
+                        android:textSize="16sp"
+                        android:paddingStart="8dp"
+                        android:buttonTint="#555555"/>
+
+                </RadioGroup>
+
+                <!-- Botón Continuar -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_continue"
+                    android:layout_width="200dp"
+                    android:layout_height="60dp"
+                    android:layout_gravity="center_horizontal"
+                    android:text="Continuar"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="#0B3D6E"
+                    app:cornerRadius="30dp"
+                    android:layout_marginBottom="8dp"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</ScrollView>

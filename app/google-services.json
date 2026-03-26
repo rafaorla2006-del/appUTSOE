@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1035056474166",
+    "project_id": "utsoe11-fd9fa",
+    "storage_bucket": "utsoe11-fd9fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1035056474166:android:eb6b3ecb47d41302b59097",
+        "android_client_info": {
+          "package_name": "com.example.appcursosuveg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClRBNAdNub2LsTJyleNJiTiq_BEtECsZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

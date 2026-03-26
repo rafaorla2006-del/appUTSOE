@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">AppCursosUveg</string>
+    <string name="mensaje_intro_cursos" translatable="false">
+        Bienvenido a UVEG. Aquí, <font color="@color/color_primario">el conocimiento no tiene límites</font>. Hemos reunido a expertos en diversas áreas para ofrecerte <font color="@color/color_primario">cursos de alta calidad</font>. Deja de posponer tus metas profesionales y personales. La clave para tu próximo gran avance está a solo un toque.
+    </string>
+</resources>
